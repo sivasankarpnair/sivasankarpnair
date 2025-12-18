@@ -17,7 +17,7 @@
 
 ## 🚀 About Me
 
-From **Intern to Lead Developer** at Coinone Global Solutions since 2022, I've architected and shipped **production Flutter applications** used across the **US, UK, and Saudi Arabia**. I specialize in solving complex performance bottlenecks, building real-time systems, and delivering enterprise-grade mobile solutions.
+From **Intern to Lead Developer** at Coinone Global Solutions since 2022, I've architected and shipped **production Flutter applications** used across the **US, UK, Qatar, and Saudi Arabia**. I specialize in solving complex performance bottlenecks, building real-time systems, and delivering enterprise-grade mobile solutions for ISPs, manufacturers, and e-commerce businesses.
 
 ```dart
 class SivasankarPNair extends FlutterDeveloper {
@@ -28,15 +28,17 @@ class SivasankarPNair extends FlutterDeveloper {
     "Real-Time Chat Systems",
     "Firebase Cost Reduction",
     "Enterprise App Architecture",
-    "MVC Design Patterns"
+    "Native SDK Integration",
+    "ePos & mPos Systems"
   ];
   
   Map<String, dynamic> get achievements => {
     "RAM_Reduction": "500MB → 200MB (-60%)",
     "Firebase_Cost_Savings": "~80%",
     "FPS_Improvement": "Multi-fold performance gains",
-    "Published_Apps": ["Play Store", "App Store"],
-    "Team_Leadership": "Code reviews & mentorship"
+    "Published_Apps":  ["Play Store", "App Store"],
+    "Project_Duration": "Up to 1 year long enterprise builds",
+    "Team_Collaboration": "UI/UX teams, Backend teams, Cross-functional"
   };
 }
 ```
@@ -45,16 +47,32 @@ class SivasankarPNair extends FlutterDeveloper {
 
 ## 💼 Featured Projects
 
-### 🎨 **Teresa Designs** | Boutique Customer Management Platform
+### 🎨 **Teresa Designs Ecosystem** | Complete Boutique Management Platform
 **🌍 US & UK** • **📱 Play Store & App Store**
 
-> Transformed unstructured WhatsApp workflows into a structured 3-app ecosystem for boutique management
+> Transformed unstructured WhatsApp workflows into a comprehensive 3-app ecosystem
 
-**🔥 Key Achievements:**
-- 🚀 **Memory Optimization**: Reduced RAM from ~500MB to <200MB through lazy-loaded audio controllers
-- 💬 **Real-Time Chat**: Built one-to-one messaging with paginated loading (20 messages/batch)
+#### **Teresa Customer App**
+- 💬 Real-time one-to-one chat with boutique designers
+- 📦 Order tracking and conversation history
+- 🎯 Structured customer engagement
+
+#### **Teresa CRM Application**
+- 🏢 **Complete Order Lifecycle Management**:  Chat → Designer Assignment → Production → Delivery
+- 📊 **Live Status Dashboard**: Real-time visibility of orders across all stages
+  - 💬 Orders in chat
+  - 👨‍🎨 Orders with designers
+  - 🏭 Orders in production
+  - 📦 Orders packed
+  - 🚚 Orders delivered
+- 🎯 **Intricate Workflow**: From first contact to final delivery confirmation
+- ⚡ **GUI & UX Excellence**: Intuitive interface for rapid order management
+
+**🔥 Technical Achievements:**
+- 🚀 **Memory Optimization**:  Reduced RAM from ~500MB to <200MB through lazy-loaded audio controllers
+- 💬 **Real-Time Architecture**:  Paginated message loading (20 messages/batch)
 - 💰 **Cost Reduction**:  Slashed Firebase costs by ~80% through optimized read/write operations
-- ⚡ **Performance**:  Multi-fold FPS improvements with zero UX compromise
+- ⚡ **Performance**: Multi-fold FPS improvements with zero UX compromise
 - 📈 **Scalability**: Architected for growth from dozens to thousands of DAUs
 
 **Role:** Solo Developer | UI/UX Designer | System Architect
@@ -69,11 +87,35 @@ class SivasankarPNair extends FlutterDeveloper {
 **🔥 Key Achievements:**
 - 🌐 **Offline-First**: Designed for frequent network drops & low bandwidth
 - 🧠 **Smart Architecture**: In-memory data retention across workflows, minimal API calls
-- ♻️ **Code Efficiency**: Reusable screens with enum-based switching
+- ♻️ **Code Efficiency**:  Reusable screens with enum-based switching
 - 🛡️ **Industrial UX**:  Tailored interface through on-site user observation
 - 🎯 **Enterprise-Grade**: <10 users with 100% reliability requirements
 
 **Role:** Sole Flutter Developer | UI/UX Designer | Technical Architect
+
+---
+
+### 💳 **RQMA ePos & mPos Systems** | ISP Merchant Management Platform
+**🇶🇦 Qatar** • **🏢 Enterprise System** • **⏱️ 1-Year Development Cycle**
+
+> Enterprise point-of-sale system for **Ooredoo** (Major ISP) merchant network
+
+**🔥 Key Features:**
+- 📱 **Comprehensive SIM Management**: Recharge, track, issue, and manage SIM cards
+- 💰 **Dynamic Pricing**: Real-time price management and tracking
+- 🖨️ **Native Integration**: Local barcode thermal printer systems
+- 👥 **Cross-Team Collaboration**: 
+  - UI/UX team at **WowMakers**
+  - Development team at **Recharge Qatar**
+- 📊 **Merchant Dashboard**: Complete transaction and inventory visibility
+
+**🔧 Technical Complexity:**
+- 🔌 Platform channels for native printer SDK integration
+- 🏗️ Year-long iterative development with multiple stakeholders
+- 🎨 Collaborative UI/UX implementation
+- 🔐 Secure payment and transaction handling
+
+**Role:** Lead Flutter Developer | Cross-Functional Team Lead | Native Integration Specialist
 
 ---
 
@@ -85,8 +127,8 @@ class SivasankarPNair extends FlutterDeveloper {
 **🔥 Key Achievements:**
 - 💡 **Innovation**: Chat-based ordering with integrated search
 - 👥 **Team Leadership**: Led architecture decisions & code reviews
-- 🎯 **UX Breakthrough**: Solved traditional catalog ordering pain points
-- ⚡ **Performance**:  Continuous optimization for business-critical operations
+- 🎯 **UX Breakthrough**:  Solved traditional catalog ordering pain points
+- ⚡ **Performance**: Continuous optimization for business-critical operations
 
 **Role:** Lead Developer | Architecture Oversight | Performance Engineer
 
@@ -109,23 +151,43 @@ class SivasankarPNair extends FlutterDeveloper {
 - 🔥 **Performance Engineering**: Memory optimization, FPS tuning, widget lifecycle management
 - 💬 **Real-Time Systems**: Chat, notifications, live data streaming
 - 💰 **Cost Optimization**: Firebase resource management, efficient API design
-- 🔌 **Integrations**: Platform channels, native SDKs, REST APIs
-- 📦 **Publishing**: Play Store & App Store deployment workflows
+- 🔌 **Native Integrations**: Platform channels, thermal printers, barcode systems
+- 🏢 **Enterprise Systems**: ePos/mPos, ERP, CRM platforms
+- 📦 **Publishing**:  Play Store & App Store deployment workflows
+- 👥 **Cross-Functional Collaboration**: UI/UX teams, backend teams, clients
 
 ---
 
-## 📊 What I Bring to the Table
+## 📊 Portfolio Highlights
+
+<div align="center">
+
+| **Project Type** | **Count** | **Regions** |
+|: ---|:---:|:---|
+| 📱 Production Apps (Published) | 3 | 🇺🇸 🇬🇧 |
+| 🏢 Enterprise Internal Systems | 2 | 🇸🇦 🇶🇦 |
+| 💬 Real-Time Chat Systems | 2 | US, UK |
+| 🖨️ Native SDK Integrations | 1 | Qatar |
+| 👥 Cross-Team Projects | 1 | Year-long |
+
+</div>
+
+---
+
+## 📈 Impact & Achievements
 
 <div align="center">
 
 | **Impact** | **Result** |
-|: ---|:---|
+|:---|:---|
 | 🧠 Memory Optimization | Reduced app RAM by **60%** (500MB → 200MB) |
 | 💰 Cost Reduction | Cut Firebase costs by **~80%** |
 | ⚡ Performance | **Multi-fold** FPS & scroll improvements |
-| 🏗️ Architecture | Built **3 production apps** (US, UK, Saudi Arabia) |
-| 👥 Leadership | Mentored teams & conducted **code reviews** |
+| 🏗️ Architecture | Built **5 production systems** (US, UK, Saudi, Qatar) |
+| 👥 Leadership | Led cross-functional teams & conducted **code reviews** |
 | 🌐 Enterprise Experience | **On-site development** for multi-million dollar company |
+| ⏱️ Long-Term Projects | **1-year** enterprise development cycles |
+| 🔌 Native Integration | Thermal printers, barcode systems, platform channels |
 
 </div>
 
@@ -147,21 +209,43 @@ graph LR
 
 **Coinone Global Solutions** | 2022 – Present
 - 📈 Progressed from Intern → Lead Developer
-- 🚀 Shipped production apps to **millions of potential users**
+- 🚀 Shipped **5 major projects** across **4 countries**
 - 🏆 Solved critical performance, memory, and cost challenges
-- 👨‍💻 Led technical architecture & UI/UX design
+- 👨‍💻 Led technical architecture, UI/UX design, and native integrations
 - 🌍 Delivered on-site enterprise solutions internationally
+- 👥 Collaborated with UI/UX and backend teams on year-long projects
 
 ---
 
-## 🌟 Why Work With Me? 
+## 🌟 What Sets Me Apart
 
 ✅ **End-to-End Ownership**: From UI/UX design to App Store deployment  
 ✅ **Performance-Driven**: Proven track record of optimization (RAM, FPS, costs)  
-✅ **Enterprise Experience**: Built mission-critical internal systems on-site  
-✅ **Production Ready**: Apps running in US, UK, and Middle East markets  
-✅ **Problem Solver**: Architect solutions for complex real-world challenges  
-✅ **Team Player**: Code reviews, mentorship, and collaborative leadership  
+✅ **Enterprise Experience**:  Built mission-critical internal systems (ERP, ePos, CRM)  
+✅ **Production Ready**: Apps running in US, UK, Saudi Arabia, and Qatar  
+✅ **Complex Integrations**: Native SDKs, thermal printers, real-time systems  
+✅ **Cross-Functional Leadership**:  Collaborated with UI/UX teams, backend teams, ISPs  
+✅ **Long-Term Commitment**: Year-long projects with multiple stakeholders  
+
+---
+
+## 💼 Project Breakdown by Type
+
+<div align="center">
+
+### **Consumer Apps** 🛍️
+Teresa Designs (Customer App) • La Sovrana Orders
+
+### **Enterprise CRM & ERP** 🏢
+Teresa CRM • Seashore ERP
+
+### **Financial & Telecom** 💳
+RQMA ePos & mPos (Ooredoo ISP)
+
+### **Technical Specializations**
+Real-Time Chat • Native Printer Integration • Live Dashboards • Offline-First Architecture
+
+</div>
 
 ---
 
@@ -170,7 +254,7 @@ graph LR
 <div align="center">
 
 **Open to Senior/Lead Flutter Developer roles**  
-*Enterprise • Product-Based • Remote*
+*Enterprise • Product-Based • Remote • International*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 [![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
@@ -182,7 +266,7 @@ graph LR
 
 <div align="center">
   
-### 💡 *"From intern to lead developer — building Flutter apps that scale, perform, and deliver real business value."*
+### 💡 *"From intern to lead developer — building Flutter apps that scale, perform, and deliver real business value across continents."*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sivasankarpnair&color=0066ff&style=for-the-badge)
 
